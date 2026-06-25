@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ *
+ * NegroMart Kitchen — Walmart-inspired design tokens (Tailwind v4)
+ * ------------------------------------------------------------------ */
+@theme {
+  --color-wm-blue: #0071dc;        /* primary brand blue   */
+  --color-wm-blue-dark: #004f9a;   /* hovers / nav bar     */
+  --color-wm-blue-ink: #001e60;    /* dark text on blue    */
+  --color-wm-sky: #cfe8fb;         /* light hero wash      */
+  --color-wm-spark: #ffc220;       /* signature yellow     */
+  --color-wm-spark-dark: #f2a900;
+  --color-wm-gray: #f5f7fa;        /* page background      */
+  --color-wm-line: #e6e9ee;        /* borders              */
+  --color-wm-ink: #2a2a2a;         /* body text            */
+  --color-wm-muted: #74767c;       /* secondary text       */
+  --color-wm-green: #008768;       /* in-stock / savings   */
+
+  --radius-card: 0.75rem;
+}
+
+html,
+body {
+  background: var(--color-wm-gray);
+  color: var(--color-wm-ink);
+}
+
+/* Hide number-input spinners on the quantity stepper */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
